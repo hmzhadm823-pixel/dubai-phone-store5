@@ -1,0 +1,20 @@
+{
+  "name": "دبي فون ستور - Dubai Phone Store",
+  "short_name": "دبي فون",
+  "description": "متجر دبي فون لبيع الهواتف الحديثة والمستعملة المفحوصة والإكسسوارات الأصلية مع خدمة الاستبدال والضمان.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f5f2",
+  "theme_color": "#1c1917",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

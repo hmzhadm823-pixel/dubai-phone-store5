@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>دبي فون ستور | موبايلات جديدة ومستعملة وإكسسوارات أصلية</title>
+  <meta name="description" content="متجر دبي فون ستور لبيع الهواتف الحديثة والمستعملة المفحوصة بضمان معتمد والإكسسوارات الأصلية مع خدمة الاستبدال والتوصيل السريع." />
+  <meta name="theme-color" content="#181715" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#store" class="brand" id="brandHome" aria-label="دبي فون ستور">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="2" width="12" height="20" rx="3" />
+            <line x1="10" y1="5.5" x2="14" y2="5.5" />
+            <path d="M9.5 12.5l1.8 1.8 3.4-3.8" stroke="#f5f5f4" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <strong>دبي فون ستور</strong>
+          <span>جديد • مستعمل • إكسسوارات</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <button class="nav-btn active" data-view="store" id="navStore">المتجر</button>
+        <button class="nav-btn" data-view="tradein" id="navTradeIn">بيع أو استبدل</button>
+        <button class="nav-btn" data-view="favorites" id="navFavorites">المفضلة</button>
+        <button class="nav-btn" data-view="admin" id="navAdmin">إدارة المتجر</button>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="تبديل المظهر">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+        <button class="cart-btn" id="openCartBtn" aria-label="فتح السلة">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1" />
+            <circle cx="20" cy="21" r="1" />
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+          </svg>
+          <span>السلة</span>
+          <span class="badge-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Store View -->
+    <section class="view active" id="view-store">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1>أحدث الموبايلات والمستعمل المفحوص في مكان واحد</h1>
+          <p>تسوق من دبي فون ستور بثقة: هواتف جديدة بضمان الوكيل، وأجهزة مستعملة مفحوصة بنسبة بطارية واضحة، وإكسسوارات أصلية بتوصيل سريع لجميع المحافظات.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="heroShopBtn">تصفح الأجهزة</button>
+            <button class="btn btn-outline" id="heroUsedBtn">المستعمل بحالة الزيرو</button>
+            <button class="btn btn-accent" id="heroTradeBtn">استبدل جهازك</button>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>ضمان معتمد</strong>
+              <span>حتى 12 شهرًا للجديد</span>
+            </div>
+            <div class="trust-item">
+              <strong>فحص 25 نقطة</strong>
+              <span>تقرير بطارية لكل مستعمل</span>
+            </div>
+            <div class="trust-item">
+              <strong>شحن مجاني</strong>
+              <span>للطلبات فوق 10,000 ج.م</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-tile"><img src="./assets/iphone16pro.jpg" alt="" /></div>
+          <div class="hero-tile"><img src="./assets/s24ultra.jpg" alt="" /></div>
+          <div class="hero-tile"><img src="./assets/earbuds.jpg" alt="" /></div>
+          <div class="hero-tile"><img src="./assets/bundle.jpg" alt="" /></div>
+        </div>
+      </div>
+
+      <div class="toolbar" id="catalogSection">
+        <div class="search-row">
+          <div class="search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input type="search" id="searchInput" class="input" placeholder="ابحث عن آيفون، سامسونج، شاحن، سماعة..." />
+          </div>
+          <select id="brandFilter" class="select select-inline" aria-label="تصفية حسب الماركة">
+            <option value="all">كل الماركات</option>
+          </select>
+          <select id="sortSelect" class="select select-inline" aria-label="ترتيب المنتجات">
+            <option value="featured">الأكثر تميزًا</option>
+            <option value="price-asc">الأقل سعرًا</option>
+            <option value="price-desc">الأعلى سعرًا</option>
+            <option value="newest">الأحدث إضافة</option>
+          </select>
+        </div>
+
+        <div class="tabs-scroll" role="tablist" aria-label="أقسام المتجر">
+          <button class="chip active" data-cat="all" role="tab">الكل</button>
+          <button class="chip" data-cat="new" role="tab">موبايلات جديدة</button>
+          <button class="chip" data-cat="used" role="tab">موبايلات مستعملة</button>
+          <button class="chip" data-cat="accessories" role="tab">إكسسوارات أصلية</button>
+        </div>
+      </div>
+
+      <div class="results-meta">
+        <span id="resultsCount">جاري التحميل...</span>
+        <button id="clearFiltersBtn" class="nav-btn" style="padding:4px 8px;font-size:12px;display:none;">مسح الفلاتر</button>
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- Trade-in View -->
+    <section class="view" id="view-tradein">
+      <div class="panel">
+        <div class="section-head">
+          <h2>بيع أو استبدل جهازك القديم</h2>
+          <p>احصل على تسعيرة تقديرية فورية لجهازك المستعمل وأرسل طلبك ليتم التواصل معك من فريق دبي فون ستور.</p>
+        </div>
+        <form id="tradeInForm">
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="tiBrand">الماركة</label>
+              <select id="tiBrand" class="select" required>
+                <option value="Apple">Apple (آيفون)</option>
+                <option value="Samsung">Samsung (سامسونج)</option>
+                <option value="Xiaomi">Xiaomi (شاومي)</option>
+                <option value="Oppo">Oppo (أوبو)</option>
+                <option value="Other">ماركة أخرى</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tiModel">الموديل</label>
+              <input id="tiModel" class="input" type="text" placeholder="مثال: iPhone 14 Pro Max" required />
+            </div>
+            <div class="field">
+              <label for="tiStorage">المساحة التخزينية</label>
+              <select id="tiStorage" class="select">
+                <option value="64">64 جيجابايت</option>
+                <option value="128" selected>128 جيجابايت</option>
+                <option value="256">256 جيجابايت</option>
+                <option value="512">512 جيجابايت</option>
+                <option value="1024">1 تيرابايت</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tiCondition">الحالة الخارجية</label>
+              <select id="tiCondition" class="select">
+                <option value="like_new">كالزيرو بدون خدوش (A+)</option>
+                <option value="good">ممتاز بخدوش خفيفة جدًا (A)</option>
+                <option value="fair">جيد مع آثار استخدام واضحة (B)</option>
+                <option value="needs_repair">يحتاج صيانة / شاشة مكسورة</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tiBattery">نسبة البطارية (%)</label>
+              <input id="tiBattery" class="input" type="number" min="50" max="100" value="88" />
+            </div>
+            <div class="field">
+              <label for="tiBox">العلبة والمشتملات</label>
+              <select id="tiBox" class="select">
+                <option value="full">العلبة الأصلية + الشاحن</option>
+                <option value="box">العلبة فقط</option>
+                <option value="none">الجهاز فقط</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tiType">نوع الطلب</label>
+              <select id="tiType" class="select">
+                <option value="tradein">استبدال بجهاز من المتجر</option>
+                <option value="sell">بيع كاش مباشر</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="tiPhone">رقم الموبايل / واتساب</label>
+              <input id="tiPhone" class="input" type="tel" placeholder="01XXXXXXXXX" required />
+            </div>
+          </div>
+
+          <div class="estimate-box">
+            <div>
+              <span style="font-size:13px;color:var(--text-muted);font-weight:700;">التسعيرة التقديرية المبدئية</span>
+              <strong id="tiEstimateText">19,500 - 22,500 ج.م</strong>
+            </div>
+            <span style="font-size:12px;color:var(--text-muted);max-width:260px;">السعر النهائي يتأكد بعد الفحص المجاني في الفرع أو عند المندوب.</span>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button type="submit" class="btn btn-primary">إرسال طلب التقييم</button>
+            <a id="tiWhatsAppLink" class="btn btn-whatsapp" target="_blank" rel="noopener">إرسال عبر واتساب</a>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Favorites View -->
+    <section class="view" id="view-favorites">
+      <div class="section-head">
+        <h2>الأجهزة المفضلة</h2>
+        <p>قائمتك السريعة للأجهزة والإكسسوارات التي حفظتها للرجوع إليها.</p>
+      </div>
+      <div class="product-grid" id="favoritesGrid"></div>
+    </section>
+
+    <!-- Admin View -->
+    <section class="view" id="view-admin">
+      <div class="section-head">
+        <h2>إدارة متجر دبي فون ستور</h2>
+        <p>أضف منتجات جديدة أو مستعملة، وتابع الطلبات وطلبات الاستبدال المحفوظة على جهازك.</p>
+      </div>
+
+      <div class="stats-row" id="adminStats"></div>
+
+      <div class="panel">
+        <div class="section-head" style="margin-bottom:14px;">
+          <h2 style="font-size:17px;">إضافة منتج جديد للمتجر</h2>
+        </div>
+        <form id="addProductForm">
+          <div class="form-grid cols-2">
+            <div class="field">
+              <label for="npName">اسم المنتج</label>
+              <input id="npName" class="input" required placeholder="مثال: iPhone 15 Pro مستعمل" />
+            </div>
+            <div class="field">
+              <label for="npBrand">الماركة</label>
+              <input id="npBrand" class="input" required placeholder="Apple / Samsung / Anker" />
+            </div>
+            <div class="field">
+              <label for="npCategory">القسم</label>
+              <select id="npCategory" class="select">
+                <option value="new">موبايل جديد</option>
+                <option value="used">موبايل مستعمل</option>
+                <option value="accessories">إكسسوارات</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="npPrice">السعر (ج.م)</label>
+              <input id="npPrice" class="input" type="number" min="1" required placeholder="25000" />
+            </div>
+            <div class="field">
+              <label for="npStorage">المساحة / المواصفة الرئيسية</label>
+              <input id="npStorage" class="input" placeholder="مثال: 256GB أو 35W" />
+            </div>
+            <div class="field">
+              <label for="npColor">اللون</label>
+              <input id="npColor" class="input" placeholder="مثال: تيتانيوم طبيعي" />
+            </div>
+            <div class="field" id="npBatteryWrap" style="display:none;">
+              <label for="npBattery">نسبة البطارية للمستعمل (%)</label>
+              <input id="npBattery" class="input" type="number" min="50" max="100" value="90" />
+            </div>
+            <div class="field" id="npGradeWrap" style="display:none;">
+              <label for="npGrade">تقييم الحالة</label>
+              <select id="npGrade" class="select">
+                <option value="A+">A+ (كالزيرو)</option>
+                <option value="A">A (ممتاز)</option>
+                <option value="B">B (جيد جدًا)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="npImage">الصورة</label>
+              <select id="npImage" class="select">
+                <option value="iphone16pro">آيفون تيتانيوم</option>
+                <option value="s24ultra">سامسونج ألترا مع قلم</option>
+                <option value="iphone13_used">آيفون أزرق داكن</option>
+                <option value="iphone13pro_used">آيفون أخضر ألبيني</option>
+                <option value="earbuds">سماعات لاسلكية</option>
+                <option value="charger">شاحن سريع</option>
+                <option value="cable">كابل شحن مضفر</option>
+                <option value="case">جراب حماية MagSafe</option>
+                <option value="bundle">باقة إكسسوارات كاملة</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="npWarranty">الضمان</label>
+              <input id="npWarranty" class="input" placeholder="مثال: ضمان سنة وكيل" />
+            </div>
+          </div>
+          <div class="field" style="margin-top:12px;">
+            <label for="npDesc">وصف مختصر</label>
+            <textarea id="npDesc" class="textarea" rows="2" placeholder="تفاصيل إضافية عن الجهاز أو الإكسسوار..."></textarea>
+          </div>
+          <div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="submit" class="btn btn-primary">إضافة للمتجر</button>
+            <button type="button" id="resetDemoBtn" class="btn btn-outline">إعادة ضبط البيانات الافتراضية</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel">
+        <div class="section-head" style="margin-bottom:10px;">
+          <h2 style="font-size:17px;">قائمة المنتجات الحالية</h2>
+        </div>
+        <div class="table-wrap">
+          <table class="list-table">
+            <thead>
+              <tr>
+                <th>المنتج</th>
+                <th>القسم</th>
+                <th>السعر</th>
+                <th>إجراء</th>
+              </tr>
+            </thead>
+            <tbody id="adminProductsBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="section-head" style="margin-bottom:10px;">
+          <h2 style="font-size:17px;">الطلبات الواردة وطلبات الاستبدال</h2>
+        </div>
+        <div id="adminOrdersWrap"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="mobile-nav" aria-label="التنقل السفلي">
+    <button class="active" data-view="store">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>المتجر</span>
+    </button>
+    <button data-view="tradein">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+      <span>استبدل</span>
+    </button>
+    <button data-view="favorites">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>المفضلة</span>
+    </button>
+    <button data-view="admin">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span>الإدارة</span>
+    </button>
+  </nav>
+
+  <!-- Product Detail Modal -->
+  <div class="overlay" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="detailModalTitle">تفاصيل المنتج</h3>
+        <button class="icon-btn" data-close="detailModal" aria-label="إغلاق">✕</button>
+      </div>
+      <div class="modal-body" id="detailModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="overlay drawer-mode" id="cartDrawer" role="dialog" aria-modal="true" aria-label="سلة المشتريات">
+    <div class="drawer">
+      <div class="modal-header">
+        <h3>سلة المشتريات</h3>
+        <button class="icon-btn" data-close="cartDrawer" aria-label="إغلاق السلة">✕</button>
+      </div>
+      <div class="modal-body" id="cartBody"></div>
+      <div class="modal-footer" id="cartFooter"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
